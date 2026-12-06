@@ -3,6 +3,18 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"benfica2627",
+         "name":"Benfica 2026-27",
+         "animated_sticker_pack":false,
+         "stickers":"27"
+      },
+      {
+         "identifier":"porto2627",
+         "name":"Porto 2026-27",
+         "animated_sticker_pack":false,
+         "stickers":"27"
+      },      
+      {
          "identifier":"teamsligaportugal22627",
          "name":"Liga Portugal 2026-27",
          "animated_sticker_pack":false,

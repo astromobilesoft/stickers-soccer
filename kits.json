@@ -3,6 +3,48 @@
    "ios_app_store_link":"",
    "sticker_packs":[   
       {
+         "identifier":"kitporto2627a",
+         "name":"Porto Home 26-27",
+         "animated_sticker_pack":false,
+         "stickers":"29"
+      },
+      {
+         "identifier":"kitporto2627b",
+         "name":"Porto Away 26-27",
+         "animated_sticker_pack":false,
+         "stickers":"29"
+      }, 
+      {
+         "identifier":"kitporto2627c",
+         "name":"Porto Third 26-27",
+         "animated_sticker_pack":false,
+         "stickers":"29"
+      },   
+      {
+         "identifier":"kitporto2627d",
+         "name":"Porto Fourth 26-27",
+         "animated_sticker_pack":false,
+         "stickers":"29"
+      }, 
+      {
+         "identifier":"kitsporting2627a",
+         "name":"Sporting Home 26-27",
+         "animated_sticker_pack":false,
+         "stickers":"24"
+      },
+      {
+         "identifier":"kitsporting2627b",
+         "name":"Sporting Away 26-27",
+         "animated_sticker_pack":false,
+         "stickers":"24"
+      }, 
+      {
+         "identifier":"kitsporting2627c",
+         "name":"Sporting Third 26-27",
+         "animated_sticker_pack":false,
+         "stickers":"24"
+      },  
+      {
          "identifier":"kitatalanta2627a",
          "name":"Atalanta Home 26-27",
          "animated_sticker_pack":false,
