@@ -3,6 +3,12 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"kitmanchestercity2627d",
+         "name":"Manchester City Kit Fourth 26-27",
+         "animated_sticker_pack":false,
+         "stickers":"20"
+      },         
+      {
          "identifier":"benfica2627",
          "name":"Benfica 2026-27",
          "animated_sticker_pack":false,
